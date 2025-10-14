@@ -1,14 +1,19 @@
-name: Build and Push Docker Image
+name: Build and Push SD WebUI Image
 
 on:
   push:
     branches:
       - main
-    tags:
-      - 'v*'
+    paths:
+      - 'Dockerfile'
+      - 'entrypoint.sh'
+      - '.github/workflows/docker-build.yml'
   pull_request:
     branches:
       - main
+    paths:
+      - 'Dockerfile'
+      - 'entrypoint.sh'
   workflow_dispatch:
 
 env:
