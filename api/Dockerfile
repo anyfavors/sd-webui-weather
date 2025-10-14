@@ -21,14 +21,3 @@ RUN mkdir -p /data/weather-art
 EXPOSE 5000
 
 CMD ["python", "app.py"]
-```
-
-**3. Create `api/app.py`:**
-
-(The entire Flask app from the ConfigMap - I'll paste it in next message to keep this readable)
-
-**4. Create `api/requirements.txt`:**
-```
-Flask==3.0.0
-requests==2.31.0
-Pillow==10.1.0
